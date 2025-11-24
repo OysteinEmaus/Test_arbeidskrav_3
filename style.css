@@ -285,7 +285,7 @@ footer .adresse {
   font-size: 3rem;
   padding-left: 40px;
   margin: 0;
-  color: #379634;
+  color: #055702;
   text-align: left;
 }
 /* Footer natt */
@@ -293,7 +293,7 @@ footer .adresse {
   background-color: #8ae1fc;
   position: relative;
   padding: 40px;
-  color: #379634;
+  color: #055702;
   font-family: "bogart", sans-serif;
 }
 .footer_natt h1 {
@@ -302,7 +302,7 @@ footer .adresse {
   font-size: 3rem;
   padding-left: 40px;
   margin: 0;
-  color: #379634;
+  color: #055702;
 }
 .apningstider_natt {
   position: absolute;
@@ -316,7 +316,7 @@ footer .adresse {
   margin-bottom: 10px;
   font-weight: 700;
   font-family: "bogart", sans-serif;
-  color: #379634;
+  color: #055702;
   text-align: left;
 }
 
