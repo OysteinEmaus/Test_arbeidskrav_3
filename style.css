@@ -195,7 +195,7 @@ h2 {
     max-width: 100%;
   }
 }
-
+/* ---------------------------------------KNAPPER--------------------------------------- */
 /* Meny knapp */
 .menu-button {
   background: #7b3e19;
@@ -236,6 +236,38 @@ h2 {
   .about-us-section + .menu-button {
     margin: 12px auto;
     padding: 8px 16px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Billetter-knapp */
+.ticket-button {
+  background: #8ae1fc;
+  color: #055702;
+}
+
+.ticket-button:hover,
+.ticket-button:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(8, 112, 135, 0.18);
+  outline: none;
+}
+
+.main_natt .ticket-button {
+  display: block;
+  margin: -40px auto 20px auto;
+  text-align: center;
+  max-width: 220px;
+  width: fit-content;
+  padding: 12px 22px;
+  border-radius: 14px;
+  z-index: 5;
+}
+
+@media (max-width: 480px) {
+  .main_natt .ticket-button {
+    margin: 12px auto;
+    padding: 10px 16px;
     font-size: 0.95rem;
   }
 }
@@ -351,6 +383,80 @@ footer .adresse {
   text-align: right;
   color: black;
 }
+
+/* ---------------------------------------EVENTS--------------------------------------- */
+.event-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.event-image-col {
+  flex: 1;
+  max-width: 400px;
+}
+
+.event-image-col h4 {
+  font-family: "bogart", sans-serif;
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #055702;
+  margin: 0 0 12px 0;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.event-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.event-details-col {
+  flex: 1;
+  max-width: 500px;
+}
+
+.event-details-col h3 {
+  font-family: "bogart", sans-serif;
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #000000;
+  margin: 0 0 8px 0;
+  text-transform: uppercase;
+}
+
+.event-date {
+  font-family: "bogart", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #000000;
+  margin: 0 0 12px 0;
+}
+
+.event-details-col p {
+  margin: 0 0 12px 0;
+  line-height: 1.6;
+  text-align: left;
+  color: black;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .event-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .event-image-col,
+  .event-details-col {
+    max-width: 100%;
+  }
+}
+
 /* ---------------------------------------HEADER NATT--------------------------------------- */
 /*Header natt*/
 .header_natt {
