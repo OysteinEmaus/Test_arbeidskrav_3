@@ -1,10 +1,10 @@
-// Easteregg script link
+/* Easteregg script link */
 const EGG_URL = "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
 
-// Emoji flash
+/* Emoji flash */
 function showFlashAndOpen(url) {
   const flash = document.createElement("div");
-  flash.textContent = "🤡🎉🤡";
+  flash.textContent = "🎉🤡🎉🤡🎉";
   Object.assign(flash.style, {
     position: "fixed",
     left: "50%",
@@ -25,7 +25,7 @@ function showFlashAndOpen(url) {
   }, 700);
 }
 
-// Trigger
+/* Trigger */
 function triggerEasterEgg() {
   try {
     showFlashAndOpen(EGG_URL);
@@ -34,7 +34,7 @@ function triggerEasterEgg() {
   }
 }
 
-// Konamikode: ↑ ↑ ↓ ↓ ← → ← → B A
+/* Konamikode: ↑ ↑ ↓ ↓ ← → ← → B A */
 const konami = [38, 38, 40, 40, 37, 39, 37, 39, 66, 65];
 let pos = 0;
 document.addEventListener("keydown", (e) => {
@@ -49,5 +49,5 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
-// public API for consoll = window.triggerEasterEgg()
+/* public API for consoll = window.triggerEasterEgg() */
 window.triggerEasterEgg = triggerEasterEgg;

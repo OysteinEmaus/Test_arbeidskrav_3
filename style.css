@@ -6,7 +6,7 @@ body {
   padding: 0;
   color: #333;
 }
-
+/* ---------------------------------------HEADER DAG--------------------------------------- */
 /*Header dag*/
 header {
   background-color: #ffffff;
@@ -38,7 +38,7 @@ header {
   color: #7b3e19;
   text-align: left;
 }
-
+/* ---------------------------------------NAV --------------------------------------- */
 /* Nav */
 nav a {
   margin: 0 15px;
@@ -52,6 +52,7 @@ nav a {
 nav a:hover {
   text-decoration: underline;
 }
+/* ---------------------------------------MAIN --------------------------------------- */
 /* main dag */
 main {
   padding: 20px;
@@ -108,7 +109,7 @@ h2 {
 .main-apningstider .schedule .header {
   font-weight: 800;
   text-align: center;
-  color: #7b3e19;
+  color: #000000;
 }
 .main-apningstider .schedule .cell {
   padding: 4px 0;
@@ -143,7 +144,7 @@ h2 {
   height: auto;
 }
 
-/* Om oss tekst */
+/* Om oss tekst forside*/
 .about-us-section {
   max-width: 1000px;
   margin: 12px auto;
@@ -162,19 +163,93 @@ h2 {
   }
 }
 
-/* Link i about-us */
-.about-us-section .highlight-link {
+/* Link i om oss og standup-tekst */
+.about-us-section .highlight-link,
+.standup-text .highlight-link {
   font-weight: 600;
   color: #000000;
   padding: 2px 6px;
   border-radius: 4px;
 }
-/* Hover-effekt for link i about-us */
-.about-us-section .highlight-link:hover,
-.about-us-section .highlight-link:focus {
+
+.standup-text .highlight-link:hover,
+.standup-text .highlight-link:focus {
   text-decoration: underline;
 }
 
+/* Standup-tekst kolonne på natt-siden */
+.standup-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.standup-text p {
+  margin: 0 0 8px 0;
+  line-height: 1.6;
+  text-align: left;
+  color: black;
+}
+
+@media (max-width: 600px) {
+  .standup-text {
+    max-width: 100%;
+  }
+}
+
+/* Meny knapp */
+.menu-button {
+  background: #7b3e19;
+  color: #fffc99;
+  border-radius: 12px;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  font-family: "bogart", sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.about-us-section + .menu-button {
+  display: block;
+  margin: 18px auto 6px auto;
+  text-align: center;
+  max-width: 220px;
+  width: fit-content;
+}
+
+.menu-button:hover,
+.menu-button:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(123, 62, 25, 0.25);
+  outline: none;
+}
+
+.menu-button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+@media (max-width: 480px) {
+  .about-us-section + .menu-button {
+    margin: 12px auto;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+  }
+}
+
+/* ---------------------------------------MAIN NATT--------------------------------------- */
+.main_natt h2 {
+  color: #055702;
+}
+
+.main_natt .main-apningstider h3 {
+  color: #055702;
+}
+
+/* ---------------------------------------FOOTER --------------------------------------- */
 /* Footer dag */
 footer {
   background-color: #fffc99;
@@ -257,6 +332,26 @@ footer .adresse {
   text-align: left;
 }
 
+/* Grid for åpningstider footer */
+.opening-hours-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.opening-hours-grid li {
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.opening-hours-grid .day {
+  font-weight: 700;
+}
+.opening-hours-grid .time {
+  text-align: right;
+  color: black;
+}
+/* ---------------------------------------HEADER NATT--------------------------------------- */
 /*Header natt*/
 .header_natt {
   background-color: #ffffff;
@@ -288,6 +383,7 @@ footer .adresse {
   color: #055702;
   text-align: left;
 }
+/* ---------------------------------------FOOTER NATT--------------------------------------- */
 /* Footer natt */
 .footer_natt {
   background-color: #8ae1fc;
@@ -318,26 +414,6 @@ footer .adresse {
   font-family: "bogart", sans-serif;
   color: #055702;
   text-align: left;
-}
-
-/* Grid for åpningstider footer */
-.opening-hours-grid {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.opening-hours-grid li {
-  margin-bottom: 6px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.opening-hours-grid .day {
-  font-weight: 700;
-}
-.opening-hours-grid .time {
-  text-align: right;
-  color: black;
 }
 
 /* Åpningstider natt og dag PC */
