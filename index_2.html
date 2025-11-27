@@ -8,12 +8,16 @@
   </head>
   <body>
     <header class="header_natt">
-          <div class="header-content_natt">
-            <h1 class="h1_head_natt">Kafe & le</h1>
-            <a href="index.html">
-              <img class="header-icon_natt" src="/assets/button/SWITCH - PC - NATT.png" alt="bytteknapp" />
-            </a>
-          </div>
+      <div class="header-content_natt">
+        <h1 class="h1_head_natt">Kafe & le</h1>
+        <a href="index.html">
+          <img
+            class="header-icon_natt"
+            src="/assets/button/SWITCH - PC - NATT.png"
+            alt="bytteknapp"
+          />
+        </a>
+      </div>
       <nav>
         <a href="index.html">Hjem</a>
         <a href="events.html">Events</a>
@@ -23,13 +27,107 @@
 
     <main class="main_natt">
       <h2>Velkommen til kafe og le</h2>
-      <p align="center">En kaffebar som kombinerer god kaffe og latter</p>
+      <p class="center">En kaffebar som kombinerer god kaffe og latter</p>
+      <div class="content-wrapper">
+        <div class="standup-text">
+          <p>Velkommen til standupkveld!</p>
+          <p>Her varer natten lenge, og latteren enda lenger.</p>
+            Vi har et lite univers av komikere og quizmastere, Så stemningen
+            blir tett, varm og uforutsigbar – Akkurat slik en god kveld skal
+            være.
+          </p>
+          <p>
+            Hvordan holder vi det gående? Bak scenen skjuler det seg faktisk en
+            kafé...
+          </p>
+          <p>
+            👉 Les mer om det som skjer på dagtid
+            <a href="index.html" class="highlight-link">HER</a>
+          </p>
+          <p>Eller finn billetter og arrangementer.</p>
+        </div>
+
+        <div class="main-apningstider">
+          <h3>ÅPNINGSTIDER</h3>
+          <div class="schedule">
+            <div class="cell header"></div>
+            <div class="cell header">KAFE</div>
+            <div class="cell header">STAND-UP</div>
+
+            <div class="cell day">Mandag</div>
+            <div class="cell time">08:00–17:00</div>
+            <div class="cell time">17:00–22:00</div>
+
+            <div class="cell day">Tirsdag</div>
+            <div class="cell time">08:00–17:00</div>
+            <div class="cell time">17:00–22:00</div>
+
+            <div class="cell day">Onsdag</div>
+            <div class="cell time">08:00–17:00</div>
+            <div class="cell time">17:00–22:00</div>
+
+            <div class="cell day">Torsdag</div>
+            <div class="cell time">08:00–17:00</div>
+            <div class="cell time">17:00–22:00</div>
+
+            <div class="cell day">Fredag</div>
+            <div class="cell time">08:00–17:00</div>
+            <div class="cell time">17:00–01:00</div>
+
+            <div class="cell day">Lørdag</div>
+            <div class="cell time">09:00–17:00</div>
+            <div class="cell time">17:00–03:00</div>
+
+            <div class="cell day">Søndag</div>
+            <div class="cell time">10:00–16:00</div>
+            <div class="cell time">16:00–20:00</div>
+          </div>
+        </div>
+      </div>
+      <hr />
+
+      <!-- Event section: Neste arrangement -->
+      <div class="event-section">
+        <div class="event-image-col">
+          <h4>NESTE ARRANGEMENT</h4>
+          <img
+            src="/assets/image/interior_1.png"
+            alt="Bilde av standup scenen"
+            class="event-image"
+          />
+        </div>
+        <div class="event-details-col">
+          <h3>OPEN MIC KVELD</h3>
+          <h4 class="event-date">25. oktober 2025 kl. 17:00</h4>
+          <p>
+            Er du klar for en kveld fylt med latter, overraskelser og ekte
+            standup-stemning?
+          </p>
+          <p>
+            Bli med på vår Open Mic Night, hvor både nye og erfarne komikere tar
+            scenen for å teste vitser, dele historier og få publikum til å le
+            høyt!
+          </p>
+          <p>
+            Enten du vil stå på scenen eller bare nyte showet med en kald øl i
+            hånda – dette er kvelden for deg 🍺
+          </p>
+          <p>
+            Gratis inngang – god stemning er garantert! Vil du opptre? Meld deg
+            på ved å sende oss en melding eller skriv deg opp på lista i baren
+            😄
+          </p>
+        </div>
+      </div>
+      <a href="events.html" class="menu-button ticket-button" aria-label="Billetter">BILETTER</a>
+      <hr />
     </main>
 
     <footer class="footer_natt">
       <h1 class="h1_foot_natt">Kafe & le</h1>
 
-      <p class="adresse">Lolvegen 69<br />6415 Molde</p>
+      <p class="adresse">Lolvegen 69</p>
+      <p class="adresse">6415 Molde</p>
 
       <div class="footer-mid">
         <h2>
@@ -38,7 +136,6 @@
           <a class="word3" href="om_oss.html">Kontakt oss</a>
         </h2>
 
-        <!-- Sosiale medier logoer -->
         <div class="social-icons">
           <img src="/assets/icon/Icon_facebook.png" alt="Facebook-logo" />
           <img src="/assets/icon/Icon_twitter.png" alt="Twitter-logo" />
@@ -48,16 +145,25 @@
         <p class="copyright">copyright 2025</p>
       </div>
 
-      <!-- Åpningstider til høyre -->
       <div class="apningstider_natt">
         <h3 class="h3_apningstider_natt">Åpningstider</h3>
-        <p>
-          Man–Tor: 08:00–22:00<br />
-          Fredag: 08:00–01:00<br />
-          Lørdag: 09:00–03:00<br />
-          Søndag: 10:00–20:00
-        </p>
+        <ul class="opening-hours-grid">
+          <li>
+            <span class="day">Man–Tor</span
+            ><span class="time">08:00–22:00</span>
+          </li>
+          <li>
+            <span class="day">Fredag</span><span class="time">08:00–01:00</span>
+          </li>
+          <li>
+            <span class="day">Lørdag</span><span class="time">09:00–03:00</span>
+          </li>
+          <li>
+            <span class="day">Søndag</span><span class="time">10:00–20:00</span>
+          </li>
+        </ul>
       </div>
     </footer>
+    <script src="assets/js/easteregg.js"></script>
   </body>
 </html>

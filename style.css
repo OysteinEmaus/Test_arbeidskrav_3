@@ -6,7 +6,7 @@ body {
   padding: 0;
   color: #333;
 }
-
+/* ---------------------------------------HEADER DAG--------------------------------------- */
 /*Header dag*/
 header {
   background-color: #ffffff;
@@ -38,8 +38,8 @@ header {
   color: #7b3e19;
   text-align: left;
 }
-
-/* Navnav */
+/* ---------------------------------------NAV --------------------------------------- */
+/* Nav */
 nav a {
   margin: 0 15px;
   text-decoration: none;
@@ -52,9 +52,14 @@ nav a {
 nav a:hover {
   text-decoration: underline;
 }
+/* ---------------------------------------MAIN --------------------------------------- */
 /* main dag */
 main {
   padding: 20px;
+}
+
+.center {
+  text-align: center;
 }
 
 h2 {
@@ -86,6 +91,7 @@ h2 {
   font-weight: 700;
   font-family: "bogart", sans-serif;
   color: #7b3e19;
+  text-align: center;
 }
 
 .main-apningstider p {
@@ -93,11 +99,189 @@ h2 {
   color: black;
 }
 
+/* Grid apningstider main */
+.main-apningstider .schedule {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px 20px;
+  align-items: start;
+}
+.main-apningstider .schedule .header {
+  font-weight: 800;
+  text-align: center;
+  color: #000000;
+}
+.main-apningstider .schedule .cell {
+  padding: 4px 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+}
+.main-apningstider .schedule .day {
+  text-align: left;
+  font-weight: 700;
+}
+.main-apningstider .schedule .time {
+  text-align: center;
+  color: black;
+}
+
+@media (max-width: 600px) {
+  .main-apningstider .schedule {
+    grid-template-columns: 1fr;
+  }
+  .main-apningstider .schedule .header {
+    text-align: left;
+  }
+  .main-apningstider .schedule .time {
+    text-align: left;
+  }
+}
+
 .personell_1 {
   width: 50%;
   max-width: 600px;
   height: auto;
 }
+
+/* Om oss tekst forside*/
+.about-us-section {
+  max-width: 1000px;
+  margin: 12px auto;
+  padding: 0 16px;
+}
+.about-us-section p {
+  margin: 0 0 4px 0;
+  line-height: 1.05;
+  text-align: left;
+}
+
+@media (max-width: 480px) {
+  .about-us-section p {
+    line-height: 1.3;
+    margin-bottom: 6px;
+  }
+}
+
+/* Link i om oss og standup-tekst */
+.about-us-section .highlight-link,
+.standup-text .highlight-link {
+  font-weight: 600;
+  color: #000000;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.standup-text .highlight-link:hover,
+.standup-text .highlight-link:focus {
+  text-decoration: underline;
+}
+
+/* Standup-tekst kolonne på natt-siden */
+.standup-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.standup-text p {
+  margin: 0 0 8px 0;
+  line-height: 1.6;
+  text-align: left;
+  color: black;
+}
+
+@media (max-width: 600px) {
+  .standup-text {
+    max-width: 100%;
+  }
+}
+/* ---------------------------------------KNAPPER--------------------------------------- */
+/* Meny knapp */
+.menu-button {
+  background: #7b3e19;
+  color: #fffc99;
+  border-radius: 12px;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  font-family: "bogart", sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.about-us-section + .menu-button {
+  display: block;
+  margin: 18px auto 6px auto;
+  text-align: center;
+  max-width: 220px;
+  width: fit-content;
+}
+
+.menu-button:hover,
+.menu-button:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(123, 62, 25, 0.25);
+  outline: none;
+}
+
+.menu-button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+@media (max-width: 480px) {
+  .about-us-section + .menu-button {
+    margin: 12px auto;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Billetter-knapp */
+.ticket-button {
+  background: #8ae1fc;
+  color: #055702;
+}
+
+.ticket-button:hover,
+.ticket-button:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(8, 112, 135, 0.18);
+  outline: none;
+}
+
+.main_natt .ticket-button {
+  display: block;
+  margin: -40px auto 20px auto;
+  text-align: center;
+  max-width: 220px;
+  width: fit-content;
+  padding: 12px 22px;
+  border-radius: 14px;
+  z-index: 5;
+}
+
+@media (max-width: 480px) {
+  .main_natt .ticket-button {
+    margin: 12px auto;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+  }
+}
+
+/* ---------------------------------------MAIN NATT--------------------------------------- */
+.main_natt h2 {
+  color: #055702;
+}
+
+.main_natt .main-apningstider h3 {
+  color: #055702;
+}
+
+/* ---------------------------------------FOOTER --------------------------------------- */
 /* Footer dag */
 footer {
   background-color: #fffc99;
@@ -177,7 +361,103 @@ footer .adresse {
   font-weight: 700;
   font-family: "bogart", sans-serif;
   color: #7b3e19;
+  text-align: left;
 }
+
+/* Grid for åpningstider footer */
+.opening-hours-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.opening-hours-grid li {
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.opening-hours-grid .day {
+  font-weight: 700;
+}
+.opening-hours-grid .time {
+  text-align: right;
+  color: black;
+}
+
+/* ---------------------------------------EVENTS--------------------------------------- */
+.event-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.event-image-col {
+  flex: 1;
+  max-width: 400px;
+}
+
+.event-image-col h4 {
+  font-family: "bogart", sans-serif;
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #055702;
+  margin: 0 0 12px 0;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.event-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.event-details-col {
+  flex: 1;
+  max-width: 500px;
+}
+
+.event-details-col h3 {
+  font-family: "bogart", sans-serif;
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #000000;
+  margin: 0 0 8px 0;
+  text-transform: uppercase;
+}
+
+.event-date {
+  font-family: "bogart", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #000000;
+  margin: 0 0 12px 0;
+}
+
+.event-details-col p {
+  margin: 0 0 12px 0;
+  line-height: 1.6;
+  text-align: left;
+  color: black;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .event-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .event-image-col,
+  .event-details-col {
+    max-width: 100%;
+  }
+}
+
+/* ---------------------------------------HEADER NATT--------------------------------------- */
 /*Header natt*/
 .header_natt {
   background-color: #ffffff;
@@ -206,15 +486,16 @@ footer .adresse {
   font-size: 3rem;
   padding-left: 40px;
   margin: 0;
-  color: #379634;
+  color: #055702;
   text-align: left;
 }
+/* ---------------------------------------FOOTER NATT--------------------------------------- */
 /* Footer natt */
 .footer_natt {
   background-color: #8ae1fc;
   position: relative;
   padding: 40px;
-  color: #379634;
+  color: #055702;
   font-family: "bogart", sans-serif;
 }
 .footer_natt h1 {
@@ -223,7 +504,7 @@ footer .adresse {
   font-size: 3rem;
   padding-left: 40px;
   margin: 0;
-  color: #379634;
+  color: #055702;
 }
 .apningstider_natt {
   position: absolute;
@@ -237,6 +518,25 @@ footer .adresse {
   margin-bottom: 10px;
   font-weight: 700;
   font-family: "bogart", sans-serif;
-  color: #379634;
+  color: #055702;
+  text-align: left;
 }
 
+/* Åpningstider natt og dag PC */
+.apningstider p,
+.apningstider_natt p {
+  -webkit-columns: 2;
+  -moz-columns: 2;
+  columns: 2;
+  column-gap: 24px;
+}
+
+/* Åpningstider natt og dag Mobil */
+@media (max-width: 480px) {
+  .apningstider p,
+  .apningstider_natt p {
+    -webkit-columns: 1;
+    -moz-columns: 1;
+    columns: 1;
+  }
+}

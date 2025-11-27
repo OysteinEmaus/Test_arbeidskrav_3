@@ -8,12 +8,16 @@
   </head>
   <body>
     <header>
-          <div class="header-content_dag">
-            <h1 class="h1_head_dag">Kafe & le</h1>
-            <a href="index_2.html">
-              <img class="header-icon_dag" src="/assets/button/SWITCH - PC - DAG.png" alt="bytteknapp" />
-            </a>
-          </div>
+      <div class="header-content_dag">
+        <h1 class="h1_head_dag">Kafe & le</h1>
+        <a href="index_2.html">
+          <img
+            class="header-icon_dag"
+            src="/assets/button/SWITCH - PC - DAG.png"
+            alt="bytteknapp"
+          />
+        </a>
+      </div>
       <nav>
         <a href="index.html">Hjem</a>
         <a href="meny.html">Meny</a>
@@ -23,25 +27,93 @@
 
     <main>
       <h2>VELKOMMEN TIL KAFE OG LE</h2>
-      <p align="center">En kaffebar som kombinerer god kaffe og latter</p>
+      <p class="center">En kaffebar som kombinerer god kaffe og latter</p>
       <div class="content-wrapper">
-        <img class="personell_1" src="/assets/image/personell_1.png" alt="Bilde av personalet" />
+        <img
+          class="personell_1"
+          src="/assets/image/personell_1.png"
+          alt="Bilde av personalet"
+        />
         <div class="main-apningstider">
           <h3>ÅPNINGSTIDER</h3>
-          <p>
-            Man–Tor: 08:00–22:00<br />
-            Fredag: 08:00–01:00<br />
-            Lørdag: 09:00–03:00<br />
-            Søndag: 10:00–20:00
-          </p>
+          <div class="schedule">
+            <div class="cell header"></div>
+            <div class="cell header">KAFE</div>
+            <div class="cell header">STAND-UP</div>
+
+            <div class="cell day">Mandag</div>
+            <div class="cell time">08:00–17:00</div>
+            <div class="cell time">17:00–22:00</div>
+
+            <div class="cell day">Tirsdag</div>
+            <div class="cell time">08:00–17:00</div>
+            <div class="cell time">17:00–22:00</div>
+
+            <div class="cell day">Onsdag</div>
+            <div class="cell time">08:00–17:00</div>
+            <div class="cell time">17:00–22:00</div>
+
+            <div class="cell day">Torsdag</div>
+            <div class="cell time">08:00–17:00</div>
+            <div class="cell time">17:00–22:00</div>
+
+            <div class="cell day">Fredag</div>
+            <div class="cell time">08:00–17:00</div>
+            <div class="cell time">17:00–01:00</div>
+
+            <div class="cell day">Lørdag</div>
+            <div class="cell time">09:00–17:00</div>
+            <div class="cell time">17:00–03:00</div>
+
+            <div class="cell day">Søndag</div>
+            <div class="cell time">10:00–16:00</div>
+            <div class="cell time">16:00–20:00</div>
+          </div>
         </div>
       </div>
+      <hr />
+      <div class="about-us-section">
+        <p>Velkommen til oss!</p>
+
+        <p>
+          På dagtid er vi en lun og levende møteplass med nystekte bakverk,
+          spesialkaffe og et personale som tar seg selv like seriøst som
+          serveringen.
+        </p>
+
+        <p>
+          Lokalet er lyst, med store vinduer, treinteriør og et åpent rom som
+          inviterer til både småprat og stillhet – og til og med latter på
+          kveldstid!
+        </p>
+
+        <p>
+          For når kvelden kommer, demper vi lyset og trekker for gardinene, og
+          da forvandles hele kaféen til en intim standup-arena.
+        </p>
+
+        <p>
+          Her kan du oppleve alt fra lokale talenter til etablerte komikere,
+          quiz-kvelder og små improvisasjonsshow.
+        </p>
+
+        <p>Eller prøve deg frem selv?</p>
+
+        <p>
+          👉 Les mer om hva som foregår på kvelden
+          <a href="index_2.html" class="highlight-link">HER</a>
+        </p>
+
+        <p>Eller ta en titt på vår meny.</p>
+      </div>
+      <a href="meny.html" class="menu-button" aria-label="Meny">MENY</a>
     </main>
 
     <footer class="footer_dag">
       <h1 class="h1_foot_dag">Kafe & le</h1>
 
-      <p class="adresse">Lolvegen 69<br />6415 Molde</p>
+      <p class="adresse">Lolvegen 69</p>
+      <p class="adresse">6415 Molde</p>
 
       <div class="footer-mid">
         <h2>
@@ -61,13 +133,23 @@
 
       <div class="apningstider">
         <h3>Åpningstider</h3>
-        <p>
-          Man–Tor: 08:00–22:00<br />
-          Fredag: 08:00–01:00<br />
-          Lørdag: 09:00–03:00<br />
-          Søndag: 10:00–20:00
-        </p>
+        <ul class="opening-hours-grid">
+          <li>
+            <span class="day">Man–Tor</span
+            ><span class="time">08:00–22:00</span>
+          </li>
+          <li>
+            <span class="day">Fredag</span><span class="time">08:00–01:00</span>
+          </li>
+          <li>
+            <span class="day">Lørdag</span><span class="time">09:00–03:00</span>
+          </li>
+          <li>
+            <span class="day">Søndag</span><span class="time">10:00–20:00</span>
+          </li>
+        </ul>
       </div>
     </footer>
+    <script src="assets/js/easteregg.js"></script>
   </body>
 </html>
